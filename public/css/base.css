@@ -1,0 +1,115 @@
+/* ===== VARIABLES Y ESTILOS BASE ===== */
+:root {
+    --verde-principal: #3A8C74;
+    --verde-claro: #8ED7B4;
+    --naranja: #F4B23C;
+    --verde-oscuro: #1E4F4A;
+    --fondo-crema: #FAF7EE;
+    
+    /* Colores adicionales para mejor diseño */
+    --gris-claro: #F9FAFB;
+    --gris-medio: #E5E7EB;
+    --gris-texto: #6B7280;
+    --gris-texto-claro: #9CA3AF;
+    --blanco: #FFFFFF;
+    
+    /* Sombras mejoradas */
+    --sombra-sm: 0 1px 2px 0 rgba(30, 79, 74, 0.05);
+    --sombra-md: 0 4px 6px -1px rgba(30, 79, 74, 0.1), 0 2px 4px -1px rgba(30, 79, 74, 0.06);
+    --sombra-lg: 0 10px 15px -3px rgba(30, 79, 74, 0.1), 0 4px 6px -2px rgba(30, 79, 74, 0.05);
+    --sombra-xl: 0 20px 25px -5px rgba(30, 79, 74, 0.1), 0 10px 10px -5px rgba(30, 79, 74, 0.04);
+    
+    /* Espaciado */
+    --espaciado-xs: 0.25rem;
+    --espaciado-sm: 0.5rem;
+    --espaciado-md: 1rem;
+    --espaciado-lg: 1.5rem;
+    --espaciado-xl: 2rem;
+    
+    /* Bordes redondeados */
+    --radio-sm: 8px;
+    --radio-md: 12px;
+    --radio-lg: 16px;
+    --radio-xl: 20px;
+    --radio-full: 9999px;
+    
+    /* Transiciones */
+    --transicion-rapida: 150ms ease;
+    --transicion-normal: 250ms ease;
+    --transicion-lenta: 350ms ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--fondo-crema);
+    color: var(--verde-oscuro);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Mejoras para móvil */
+@media (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--gris-claro);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gris-medio);
+    border-radius: var(--radio-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gris-texto-claro);
+}
+
+/* Selección de texto */
+::selection {
+    background-color: var(--verde-claro);
+    color: var(--verde-oscuro);
+}
+
+/* Focus visible mejorado */
+*:focus-visible {
+    outline: 2px solid var(--verde-principal);
+    outline-offset: 2px;
+    border-radius: var(--radio-sm);
+}
+
+/* Utilidades */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+

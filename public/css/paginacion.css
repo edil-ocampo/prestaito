@@ -1,0 +1,84 @@
+/* ===== PAGINACIÓN ===== */
+.paginacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--espaciado-md);
+    margin-top: var(--espaciado-xl);
+    padding: var(--espaciado-md) 0;
+    flex-wrap: wrap;
+}
+
+.paginacion-btn {
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radio-md);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all var(--transicion-normal);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 2px solid var(--gris-medio);
+    background: var(--blanco);
+    color: var(--verde-oscuro);
+    box-shadow: var(--sombra-sm);
+    cursor: pointer;
+}
+
+.paginacion-btn:hover {
+    background: linear-gradient(135deg, var(--verde-principal) 0%, var(--verde-oscuro) 100%);
+    color: white;
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: var(--sombra-md);
+}
+
+.paginacion-btn:active {
+    transform: translateY(0) scale(0.98);
+}
+
+.paginacion-btn.paginacion-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: var(--gris-claro);
+    color: var(--gris-texto-claro);
+    border-color: var(--gris-medio);
+}
+
+.paginacion-btn.paginacion-disabled:hover {
+    transform: none;
+    background: var(--gris-claro);
+    color: var(--gris-texto-claro);
+    box-shadow: var(--sombra-sm);
+}
+
+.paginacion-info {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--gris-texto);
+    padding: 0.5rem 1rem;
+    background: var(--gris-claro);
+    border-radius: var(--radio-md);
+    white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .paginacion {
+        flex-direction: column;
+        gap: var(--espaciado-sm);
+    }
+    
+    .paginacion-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 0.875rem 1.5rem;
+    }
+    
+    .paginacion-info {
+        order: -1;
+        width: 100%;
+        text-align: center;
+    }
+}
+
